@@ -17,6 +17,7 @@ django-search-query = { workspace = true }
 django-admin-search-query = { workspace = true }
 
 [tool.uv.exclude-newer-package]
+ty = false
 # git-pull packages release in lockstep with their workspaces, so a fresh
 # release blocking on the 3-day cooldown would block every contributor's
 # `uv sync` until it clears. `false` exempts each from any `exclude-newer`
@@ -63,7 +64,7 @@ dev = [
   "pytest-cov",
   # Lint / types
   "ruff>=0.17.3",
-  "ty",
+  "ty==0.0.113",
   "django-stubs",
   # Pygments lexer for `dsq` code fences (dev/docs only, not a runtime dep)
   "pygments",
@@ -126,6 +127,9 @@ convention = "numpy"
   # string assignments resolved by path, never user data.
   "S102",
 ]
+
+[tool.ty.terminal]
+error-on-warning = true
 
 [tool.ty.environment]
 # Django 6.0 drops Python 3.10/3.11, so the workspace floor is 3.12.

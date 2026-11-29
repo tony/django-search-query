@@ -16,6 +16,8 @@ _Upcoming changes will be written here._
 
 <!-- END PLACEHOLDER - ADD NEW CHANGELOG ENTRIES BELOW THIS LINE -->
 
+CI checks all Django search-query workspace packages, tests and documentation on the minimum and newest Python targets. ([#11](https://github.com/tony/django-search-query/pull/11))
+
 ## django-search-query 0.1.0a1 (2026-08-08)
 
 django-search-query 0.1.0a1 adds Django 6.1 support to both packages and fills
