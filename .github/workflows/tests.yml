@@ -58,8 +58,8 @@ jobs:
       - name: Format with ruff format
         run: uv run ruff format . --check
 
-      - name: Type check with ty
-        run: uv run ty check
+      - name: Check types with ty
+        run: uv run ty check --python-version ${{ matrix.python-version }}
 
       - name: Test with pytest
         run: uv run pytest --cov=./ --cov-report=xml
