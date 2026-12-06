@@ -36,10 +36,11 @@ dependencies = [
 ]
 
 [project.urls]
-"Bug Tracker" = "https://github.com/tony/django-search-query/issues"
+Homepage = "https://django-search-query.git-pull.com"
 Documentation = "https://django-search-query.git-pull.com"
 Repository = "https://github.com/tony/django-search-query"
-Changes = "https://github.com/tony/django-search-query/blob/master/CHANGES"
+Changelog = "https://django-search-query.git-pull.com/history.html"
+Issues = "https://github.com/tony/django-search-query/issues"
 
 [build-system]
 requires = ["hatchling"]
