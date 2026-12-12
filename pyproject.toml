@@ -45,8 +45,8 @@ dev = [
   "django-search-query",
   "django-admin-search-query",
   # Docs
-  "gp-sphinx==0.1.0a39",
-  "sphinx-autodoc-api-style==0.1.0a39",
+  "gp-sphinx==0.1.0a40",
+  "sphinx-autodoc-api-style==0.1.0a40",
   "gp-libs>=0.0.19",
   "sphinx-autobuild",
   # Testing
