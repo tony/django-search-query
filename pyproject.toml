@@ -65,7 +65,7 @@ dev = [
   "coverage",
   "pytest-cov",
   # Lint / types
-  "ruff>=0.17.3",
+  "ruff>=0.17.8",
   "ty==1.5.0",
   "django-stubs",
   # Pygments lexer for `dsq` code fences (dev/docs only, not a runtime dep)
