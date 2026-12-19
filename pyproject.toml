@@ -38,6 +38,8 @@ sphinx-gp-llms = false
 sphinx-gp-theme = false
 sphinx-ux-autodoc-layout = false
 sphinx-ux-badges = false
+# Adopt ruff releases immediately, bypassing the global cooldown.
+ruff = false
 
 [dependency-groups]
 dev = [
